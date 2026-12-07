@@ -36,11 +36,6 @@
       "image": "/assets/mc/pre-footer-dashboard.jpg",
       "canonical": "/signup",
       "robots": "index,follow"
-    },
-    "/admin": {
-      "title": "Admin Console — MirrorCharts",
-      "description": "MirrorCharts administrative controls.",
-      "robots": "noindex,nofollow"
     }
   }
 }

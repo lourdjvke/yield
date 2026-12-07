@@ -1,12 +1,12 @@
 {
-  "title": "The Modern Prop Trading Firm since 2015 | MirrorCharts",
-  "description": "Improve your trading skills on MirrorCharts simulated platform, pass evaluation challenges, and earn performance-based rewards.",
+  "title": "MirrorCharts — Mirror accounts up to $200,000",
+  "description": "MirrorCharts is a Mirror trading desk. Pick a 2-step, 1-step, or instant account up to $200,000, mirror top traders on major platforms, and earn performance rewards.",
   "image": "/assets/mc/pre-footer-dashboard.jpg",
   "tags": [
     "mirrorcharts",
+    "mirror trading",
     "prop trading",
-    "trading evaluation",
-    "simulated trading",
+    "mirror accounts",
     "cfd",
     "futures"
   ],
@@ -20,19 +20,19 @@
     "url": "https://yield.getmach.cloud",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
-    "description": "Improve your trading skills on MirrorCharts simulated platform, pass evaluation challenges, and earn performance-based rewards."
+    "description": "Mirror trading accounts with 2-step, 1-step, and instant paths up to $200,000 in buying power."
   },
   "pages": {
     "/login": {
       "title": "Log in — MirrorCharts",
-      "description": "Log in to your MirrorCharts profile and simulated trading workspace.",
+      "description": "Log in to your MirrorCharts profile and mirror trading workspace.",
       "image": "/assets/mc/pre-footer-dashboard.jpg",
       "canonical": "/login",
       "robots": "index,follow"
     },
     "/signup": {
       "title": "Create Profile — MirrorCharts",
-      "description": "Create your MirrorCharts profile to get started with simulated trading evaluations.",
+      "description": "Create your MirrorCharts profile to start mirror trading up to $200,000.",
       "image": "/assets/mc/pre-footer-dashboard.jpg",
       "canonical": "/signup",
       "robots": "index,follow"

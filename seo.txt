@@ -1,45 +1,45 @@
 {
-  "title": "Mirror Yield — Smart Copy Trading & Wealth Portfolio",
-  "description": "Mirror Yield is a modern copy trading and investment platform. Follow top-performing equities, track live market yields, and manage your portfolio seamlessly.",
-  "image": "/images/6-Copy-Trading-Dashboard.webp",
+  "title": "The Modern Prop Trading Firm since 2015 | MirrorCharts",
+  "description": "Improve your trading skills on MirrorCharts simulated platform, pass evaluation challenges, and earn performance-based rewards.",
+  "image": "/assets/mc/pre-footer-dashboard.jpg",
   "tags": [
-    "mirror yield",
-    "copy trading",
-    "stocks",
-    "investing",
-    "portfolio",
-    "wealth"
+    "mirrorcharts",
+    "prop trading",
+    "trading evaluation",
+    "simulated trading",
+    "cfd",
+    "futures"
   ],
-  "author": "Mirror Yield",
+  "author": "MirrorCharts",
   "robots": "index,follow",
   "canonical": "/",
   "structuredData": {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Mirror Yield",
+    "name": "MirrorCharts",
     "url": "https://yield.getmach.cloud",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
-    "description": "Smart copy trading and real-time investment portfolio platform."
+    "description": "Improve your trading skills on MirrorCharts simulated platform, pass evaluation challenges, and earn performance-based rewards."
   },
   "pages": {
     "/login": {
-      "title": "Log in — Mirror Yield",
-      "description": "Access your Mirror Yield copy trading portfolio and live positions.",
-      "image": "/images/6-Copy-Trading-Dashboard.webp",
+      "title": "Log in — MirrorCharts",
+      "description": "Log in to your MirrorCharts profile and simulated trading workspace.",
+      "image": "/assets/mc/pre-footer-dashboard.jpg",
       "canonical": "/login",
       "robots": "index,follow"
     },
     "/signup": {
-      "title": "Create Account — Mirror Yield",
-      "description": "Open your Mirror Yield copy trading account in minutes.",
-      "image": "/images/6-Copy-Trading-Dashboard.webp",
+      "title": "Create Profile — MirrorCharts",
+      "description": "Create your MirrorCharts profile to get started with simulated trading evaluations.",
+      "image": "/assets/mc/pre-footer-dashboard.jpg",
       "canonical": "/signup",
       "robots": "index,follow"
     },
     "/admin": {
-      "title": "Admin Console — Mirror Yield",
-      "description": "Mirror Yield administrative controls.",
+      "title": "Admin Console — MirrorCharts",
+      "description": "MirrorCharts administrative controls.",
       "robots": "noindex,nofollow"
     }
   }
